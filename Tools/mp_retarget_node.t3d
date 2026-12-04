@@ -1,0 +1,6 @@
+Begin Object Class=/Script/IKRigDeveloper.AnimGraphNode_RetargetPoseFromMesh Name="AnimGraphNode_RetargetPoseFromMesh_0"
+   Node=(IKRetargeterAsset="/Script/IKRig.IKRetargeter'/Game/BackrUms/Characters/Retarget/RTG_Mannequin_a_Tripo.RTG_Mannequin_a_Tripo'")
+   NodePosX=-450
+   NodePosY=0
+   NodeGuid=139CA59A23EB479ABE6C34D375F52BDD
+End Object
