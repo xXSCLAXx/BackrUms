@@ -1,0 +1,21 @@
+# Unreal Engine: binary assets (no line-ending conversion, no text diff/merge)
+*.uasset binary
+*.umap binary
+*.ubulk binary
+*.uexp binary
+*.upk binary
+
+# Source art / media
+*.fbx binary
+*.obj binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.tga binary
+*.psd binary
+*.exr binary
+*.hdr binary
+*.wav binary
+*.mp3 binary
+*.ogg binary
+*.mp4 binary
