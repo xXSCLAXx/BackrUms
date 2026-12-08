@@ -1,7 +1,8 @@
 # -*- coding: utf-8 -*-
 # Fase 1 (Yuri): jugador y mandos.
 #   - Acciones de entrada nuevas (correr, linterna, interactuar, pausa) con teclado y mando.
-#     El DualSense se lee con el plugin GameInput (Config/DefaultInput.ini); el mando de Xbox por XInput.
+#     El DualSense se lee con el plugin RawInput (Config/DefaultInput.ini); el mando de Xbox por XInput.
+#     (GameInput se probo y soltaba el DualSense por Bluetooth a los 0.3 s.)
 #   - Correr con energia, linterna con bateria (y pilas repartidas por el mapa), escondites en los casilleros.
 #   - HUD por jugador (energia, bateria, aviso de interaccion) y vista desde dentro del casillero.
 #   - Dificultad (FACIL / NORMAL / DIFICIL): contador final, pilas, gasto de bateria, velocidad de las criaturas.
@@ -87,7 +88,7 @@ def entrada():
         for t in teclas:
             imc.map_key(acc[ia], k(t))
     save(imc)
-    # GameInput no se inicializa con -unattended; la configuracion del DualSense esta en Config/DefaultInput.ini
+    # La configuracion del DualSense (RawInput) esta en Config/DefaultInput.ini
     return imc
 
 

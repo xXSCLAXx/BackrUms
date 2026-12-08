@@ -86,6 +86,8 @@ administrar) y cosas que descubrir (notas, acertijo), jugable con teclado o mand
 
 Yuri eligió **A**.
 
+> **Cambio tras probar (8 dic):** GameInput detectaba el DualSense por Bluetooth y lo soltaba a los 0,3 s, y además lo pasaba al informe extendido 0x31, que no se puede leer por HID estándar. Se usa el plugin **RawInput** (lectura HID directa del informe 0x01) con el mapeo en `Config/DefaultInput.ini`. Si el mando queda en modo 0x31 (por Steam u otro programa), basta con apagarlo y encenderlo.
+
 **Mandos DualSense**: plugin **GameInput** de UE 5.8 (beta) con mapeo de reportes crudos HID para el
 DualSense (VID `054C`, PID `0CE6`; formato USB y los dos de Bluetooth). Plan B si falla: DS4Windows o Steam
 Input (requieren instalar algo en la PC de juego). Xbox: XInput nativo.

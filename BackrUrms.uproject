@@ -16,11 +16,7 @@
 			"Enabled": true
 		},
 		{
-			"Name": "GameInput",
-			"Enabled": true
-		},
-		{
-			"Name": "GameInputWindows",
+			"Name": "RawInput",
 			"Enabled": true
 		}
 	]
