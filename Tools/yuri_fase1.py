@@ -703,16 +703,27 @@ def foco_por_tick(ge, w, var_sub, botones, ref):
     X = Expr(ge, tick, 200, 400)
     libre = X.not_(X.r(WG + "HasFocusedDescendants"))
     if var_sub:
+        # El AND de Blueprint evalua los dos lados: IsInViewport sobre un Sub vacio da "Accessed None".
+        # Por eso se separa con una rama: Sub valido -> comprobar si esta en pantalla; si no, solo el foco.
         sub = X.var(var_sub)
-        encima = X.and_(X.valid(sub), X.r(WG + "IsInViewport", self=sub))
-        libre = X.and_(libre, X.not_(encima))
-    b = branch(ge, tick, 300, 0); link(libre, pin(b, "Condition", IN_)); link(then(tick), exec_in(b))
-    if len(botones) == 1:
-        foco(ge, botones[0][1], then(b, "then"), tick, 600, 0)
+        bv = branch(ge, tick, 250, 0); link(X.valid(sub), pin(bv, "Condition", IN_)); link(then(tick), exec_in(bv))
+        b = branch(ge, tick, 450, -150); link(then(bv, "then"), exec_in(b))
+        link(X.and_(libre, X.not_(X.r(WG + "IsInViewport", self=X.var(var_sub)))), pin(b, "Condition", IN_))
+        ba = branch(ge, tick, 450, 150); link(then(bv, "else"), exec_in(ba)); link(libre, pin(ba, "Condition", IN_))
+        salidas = [then(b, "then"), then(ba, "then")]
     else:
-        b2 = branch(ge, tick, 550, 0); link(botones[0][0](X), pin(b2, "Condition", IN_)); link(then(b, "then"), exec_in(b2))
-        foco(ge, botones[0][1], then(b2, "then"), tick, 800, -100)
-        foco(ge, botones[1][1], then(b2, "else"), tick, 800, 200)
+        b = branch(ge, tick, 300, 0); link(libre, pin(b, "Condition", IN_)); link(then(tick), exec_in(b))
+        salidas = [then(b, "then")]
+    if len(botones) == 1:
+        f = foco(ge, botones[0][1], salidas[0], tick, 700, 0)
+        for o in salidas[1:]:
+            link(o, exec_in(f))
+    else:
+        b2 = branch(ge, tick, 650, 0); link(botones[0][0](X), pin(b2, "Condition", IN_))
+        for o in salidas:
+            link(o, exec_in(b2))
+        foco(ge, botones[0][1], then(b2, "then"), tick, 900, -100)
+        foco(ge, botones[1][1], then(b2, "else"), tick, 900, 200)
 
 
 def guardar_sub(ge, w, var_sub, clases):
