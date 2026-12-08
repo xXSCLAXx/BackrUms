@@ -261,8 +261,11 @@ def evento_custom(ge, nombre, ref, dx, dy):
 
 
 def add_var(bp, name, tipo, default=None):
-    t = {"real": L.get_basic_type_by_name("real"), "bool": L.get_basic_type_by_name("bool"),
-         "int": L.get_basic_type_by_name("int"), "string": L.get_basic_type_by_name("string")}.get(tipo, tipo)
+    if isinstance(tipo, str):
+        t = {"real": L.get_basic_type_by_name("real"), "bool": L.get_basic_type_by_name("bool"),
+             "int": L.get_basic_type_by_name("int"), "string": L.get_basic_type_by_name("string")}[tipo]
+    else:
+        t = tipo        # EdGraphPinType ya hecho (p. ej. obj_type(clase)); no se puede usar como clave de dict
     L.add_member_variable(bp, name, t)
     return default
 
