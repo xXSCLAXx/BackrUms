@@ -1,0 +1,172 @@
+Begin Object Class=/Script/UMG.Border Name="FondoMenu" ExportPath="/Script/UMG.Border'/Game/BackrUms/Network/WBP_MenuConexion.WBP_MenuConexion:WidgetTree.FondoMenu'"
+   Begin Object Class=/Script/UMG.BorderSlot Name="BorderSlot_0" ExportPath="/Script/UMG.BorderSlot'/Game/BackrUms/Network/WBP_MenuConexion.WBP_MenuConexion:WidgetTree.FondoMenu.BorderSlot_0'"
+   End Object
+   Begin Object Name="BorderSlot_0" ExportPath="/Script/UMG.BorderSlot'/Game/BackrUms/Network/WBP_MenuConexion.WBP_MenuConexion:WidgetTree.FondoMenu.BorderSlot_0'"
+      Padding=(Left=40.000000,Top=40.000000,Right=40.000000,Bottom=40.000000)
+      HorizontalAlignment=HAlign_Center
+      VerticalAlignment=VAlign_Center
+      Parent="/Script/UMG.Border'FondoMenu'"
+      Content="/Script/UMG.VerticalBox'CajaMenu'"
+   End Object
+   Slots(0)="/Script/UMG.BorderSlot'BorderSlot_0'"
+   BrushColor=(R=0.015000,G=0.015000,B=0.020000,A=1.000000)
+   bExpandedInDesigner=True
+End Object
+Begin Object Class=/Script/UMGEditor.WidgetSlotPair Name="WidgetSlotPair_0" ExportPath="/Script/UMGEditor.WidgetSlotPair'/Engine/Transient.WidgetSlotPair_0'"
+   WidgetName="FondoMenu"
+End Object
+Begin Object Class=/Script/UMG.VerticalBox Name="CajaMenu" ExportPath="/Script/UMG.VerticalBox'/Game/BackrUms/Network/WBP_MenuConexion.WBP_MenuConexion:WidgetTree.CajaMenu'"
+   Begin Object Class=/Script/UMG.VerticalBoxSlot Name="VerticalBoxSlot_0" ExportPath="/Script/UMG.VerticalBoxSlot'/Game/BackrUms/Network/WBP_MenuConexion.WBP_MenuConexion:WidgetTree.CajaMenu.VerticalBoxSlot_0'"
+   End Object
+   Begin Object Class=/Script/UMG.VerticalBoxSlot Name="VerticalBoxSlot_1" ExportPath="/Script/UMG.VerticalBoxSlot'/Game/BackrUms/Network/WBP_MenuConexion.WBP_MenuConexion:WidgetTree.CajaMenu.VerticalBoxSlot_1'"
+   End Object
+   Begin Object Class=/Script/UMG.VerticalBoxSlot Name="VerticalBoxSlot_2" ExportPath="/Script/UMG.VerticalBoxSlot'/Game/BackrUms/Network/WBP_MenuConexion.WBP_MenuConexion:WidgetTree.CajaMenu.VerticalBoxSlot_2'"
+   End Object
+   Begin Object Class=/Script/UMG.VerticalBoxSlot Name="VerticalBoxSlot_3" ExportPath="/Script/UMG.VerticalBoxSlot'/Game/BackrUms/Network/WBP_MenuConexion.WBP_MenuConexion:WidgetTree.CajaMenu.VerticalBoxSlot_3'"
+   End Object
+   Begin Object Class=/Script/UMG.VerticalBoxSlot Name="VerticalBoxSlot_4" ExportPath="/Script/UMG.VerticalBoxSlot'/Game/BackrUms/Network/WBP_MenuConexion.WBP_MenuConexion:WidgetTree.CajaMenu.VerticalBoxSlot_4'"
+   End Object
+   Begin Object Class=/Script/UMG.VerticalBoxSlot Name="VerticalBoxSlot_5" ExportPath="/Script/UMG.VerticalBoxSlot'/Game/BackrUms/Network/WBP_MenuConexion.WBP_MenuConexion:WidgetTree.CajaMenu.VerticalBoxSlot_5'"
+   End Object
+   Begin Object Class=/Script/UMG.VerticalBoxSlot Name="VerticalBoxSlot_6" ExportPath="/Script/UMG.VerticalBoxSlot'/Game/BackrUms/Network/WBP_MenuConexion.WBP_MenuConexion:WidgetTree.CajaMenu.VerticalBoxSlot_6'"
+   End Object
+   Begin Object Name="VerticalBoxSlot_0" ExportPath="/Script/UMG.VerticalBoxSlot'/Game/BackrUms/Network/WBP_MenuConexion.WBP_MenuConexion:WidgetTree.CajaMenu.VerticalBoxSlot_0'"
+      Padding=(Left=0.000000,Top=0.000000,Bottom=20.000000,Right=0.000000)
+      HorizontalAlignment=HAlign_Fill
+      Parent="/Script/UMG.VerticalBox'CajaMenu'"
+      Content="/Script/UMG.TextBlock'TxtTitulo'"
+   End Object
+   Begin Object Name="VerticalBoxSlot_1" ExportPath="/Script/UMG.VerticalBoxSlot'/Game/BackrUms/Network/WBP_MenuConexion.WBP_MenuConexion:WidgetTree.CajaMenu.VerticalBoxSlot_1'"
+      Padding=(Left=0.000000,Top=0.000000,Bottom=20.000000,Right=0.000000)
+      HorizontalAlignment=HAlign_Fill
+      Parent="/Script/UMG.VerticalBox'CajaMenu'"
+      Content="/Script/UMG.TextBlock'TxtAyuda'"
+   End Object
+   Begin Object Name="VerticalBoxSlot_2" ExportPath="/Script/UMG.VerticalBoxSlot'/Game/BackrUms/Network/WBP_MenuConexion.WBP_MenuConexion:WidgetTree.CajaMenu.VerticalBoxSlot_2'"
+      Padding=(Left=0.000000,Top=0.000000,Bottom=16.000000,Right=0.000000)
+      HorizontalAlignment=HAlign_Fill
+      Parent="/Script/UMG.VerticalBox'CajaMenu'"
+      Content="/Script/UMG.EditableTextBox'TxtIP'"
+   End Object
+   Begin Object Name="VerticalBoxSlot_3" ExportPath="/Script/UMG.VerticalBoxSlot'/Game/BackrUms/Network/WBP_MenuConexion.WBP_MenuConexion:WidgetTree.CajaMenu.VerticalBoxSlot_3'"
+      Padding=(Left=0.000000,Top=6.000000,Bottom=6.000000,Right=0.000000)
+      HorizontalAlignment=HAlign_Fill
+      Parent="/Script/UMG.VerticalBox'CajaMenu'"
+      Content="/Script/UMG.Button'BtnHostear'"
+   End Object
+   Begin Object Name="VerticalBoxSlot_4" ExportPath="/Script/UMG.VerticalBoxSlot'/Game/BackrUms/Network/WBP_MenuConexion.WBP_MenuConexion:WidgetTree.CajaMenu.VerticalBoxSlot_4'"
+      Padding=(Left=0.000000,Top=6.000000,Bottom=6.000000,Right=0.000000)
+      HorizontalAlignment=HAlign_Fill
+      Parent="/Script/UMG.VerticalBox'CajaMenu'"
+      Content="/Script/UMG.Button'BtnUnirse'"
+   End Object
+   Begin Object Name="VerticalBoxSlot_5" ExportPath="/Script/UMG.VerticalBoxSlot'/Game/BackrUms/Network/WBP_MenuConexion.WBP_MenuConexion:WidgetTree.CajaMenu.VerticalBoxSlot_5'"
+      Padding=(Left=0.000000,Top=6.000000,Bottom=6.000000,Right=0.000000)
+      HorizontalAlignment=HAlign_Fill
+      Parent="/Script/UMG.VerticalBox'CajaMenu'"
+      Content="/Script/UMG.Button'BtnLocal'"
+   End Object
+   Begin Object Name="VerticalBoxSlot_6" ExportPath="/Script/UMG.VerticalBoxSlot'/Game/BackrUms/Network/WBP_MenuConexion.WBP_MenuConexion:WidgetTree.CajaMenu.VerticalBoxSlot_6'"
+      Padding=(Left=0.000000,Top=6.000000,Bottom=6.000000,Right=0.000000)
+      HorizontalAlignment=HAlign_Fill
+      Parent="/Script/UMG.VerticalBox'CajaMenu'"
+      Content="/Script/UMG.Button'BtnSalir'"
+   End Object
+   Slots(0)="/Script/UMG.VerticalBoxSlot'VerticalBoxSlot_0'"
+   Slots(1)="/Script/UMG.VerticalBoxSlot'VerticalBoxSlot_1'"
+   Slots(2)="/Script/UMG.VerticalBoxSlot'VerticalBoxSlot_2'"
+   Slots(3)="/Script/UMG.VerticalBoxSlot'VerticalBoxSlot_3'"
+   Slots(4)="/Script/UMG.VerticalBoxSlot'VerticalBoxSlot_4'"
+   Slots(5)="/Script/UMG.VerticalBoxSlot'VerticalBoxSlot_5'"
+   Slots(6)="/Script/UMG.VerticalBoxSlot'VerticalBoxSlot_6'"
+   bExpandedInDesigner=True
+End Object
+Begin Object Class=/Script/UMG.TextBlock Name="TxtTitulo" ExportPath="/Script/UMG.TextBlock'/Game/BackrUms/Network/WBP_MenuConexion.WBP_MenuConexion:WidgetTree.TxtTitulo'"
+   Text=NSLOCTEXT("MenuConexion", "Titulo", "BACKRUMS - MULTIJUGADOR POR IP")
+   Font=(FontObject="/Script/Engine.Font'/Engine/EngineFonts/Roboto.Roboto'",TypefaceFontName="Bold",Size=30)
+   Justification=Center
+End Object
+Begin Object Class=/Script/UMG.TextBlock Name="TxtAyuda" ExportPath="/Script/UMG.TextBlock'/Game/BackrUms/Network/WBP_MenuConexion.WBP_MenuConexion:WidgetTree.TxtAyuda'"
+   Text=NSLOCTEXT("MenuConexion", "Ayuda", "Host: pulsa HOSTEAR y pasa tu IP local al otro jugador.\nCliente: escribe la IP del host y pulsa UNIRSE.")
+   Font=(FontObject="/Script/Engine.Font'/Engine/EngineFonts/Roboto.Roboto'",TypefaceFontName="Bold",Size=13)
+   Justification=Center
+   AutoWrapText=True
+End Object
+Begin Object Class=/Script/UMG.EditableTextBox Name="TxtIP" ExportPath="/Script/UMG.EditableTextBox'/Game/BackrUms/Network/WBP_MenuConexion.WBP_MenuConexion:WidgetTree.TxtIP'"
+   HintText=NSLOCTEXT("MenuConexion", "HintIP", "IP del host (ej. 192.168.1.10)")
+   MinimumDesiredWidth=420.000000
+   Justification=Center
+   bIsVariable=True
+End Object
+Begin Object Class=/Script/UMG.Button Name="BtnHostear" ExportPath="/Script/UMG.Button'/Game/BackrUms/Network/WBP_MenuConexion.WBP_MenuConexion:WidgetTree.BtnHostear'"
+   Begin Object Class=/Script/UMG.ButtonSlot Name="ButtonSlot_0" ExportPath="/Script/UMG.ButtonSlot'/Game/BackrUms/Network/WBP_MenuConexion.WBP_MenuConexion:WidgetTree.BtnHostear.ButtonSlot_0'"
+   End Object
+   Begin Object Name="ButtonSlot_0" ExportPath="/Script/UMG.ButtonSlot'/Game/BackrUms/Network/WBP_MenuConexion.WBP_MenuConexion:WidgetTree.BtnHostear.ButtonSlot_0'"
+      Padding=(Left=12.000000,Top=8.000000,Right=12.000000,Bottom=8.000000)
+      Parent="/Script/UMG.Button'BtnHostear'"
+      Content="/Script/UMG.TextBlock'TxtBtnHostear'"
+   End Object
+   Slots(0)="/Script/UMG.ButtonSlot'ButtonSlot_0'"
+   bIsVariable=True
+   bExpandedInDesigner=True
+End Object
+Begin Object Class=/Script/UMG.TextBlock Name="TxtBtnHostear" ExportPath="/Script/UMG.TextBlock'/Game/BackrUms/Network/WBP_MenuConexion.WBP_MenuConexion:WidgetTree.TxtBtnHostear'"
+   Text=NSLOCTEXT("MenuConexion", "BtnHost", "HOSTEAR PARTIDA")
+   ColorAndOpacity=(SpecifiedColor=(R=0.020000,G=0.020000,B=0.020000,A=1.000000))
+   Font=(FontObject="/Script/Engine.Font'/Engine/EngineFonts/Roboto.Roboto'",TypefaceFontName="Bold",Size=16)
+   Justification=Center
+End Object
+Begin Object Class=/Script/UMG.Button Name="BtnUnirse" ExportPath="/Script/UMG.Button'/Game/BackrUms/Network/WBP_MenuConexion.WBP_MenuConexion:WidgetTree.BtnUnirse'"
+   Begin Object Class=/Script/UMG.ButtonSlot Name="ButtonSlot_0" ExportPath="/Script/UMG.ButtonSlot'/Game/BackrUms/Network/WBP_MenuConexion.WBP_MenuConexion:WidgetTree.BtnUnirse.ButtonSlot_0'"
+   End Object
+   Begin Object Name="ButtonSlot_0" ExportPath="/Script/UMG.ButtonSlot'/Game/BackrUms/Network/WBP_MenuConexion.WBP_MenuConexion:WidgetTree.BtnUnirse.ButtonSlot_0'"
+      Padding=(Left=12.000000,Top=8.000000,Right=12.000000,Bottom=8.000000)
+      Parent="/Script/UMG.Button'BtnUnirse'"
+      Content="/Script/UMG.TextBlock'TxtBtnUnirse'"
+   End Object
+   Slots(0)="/Script/UMG.ButtonSlot'ButtonSlot_0'"
+   bIsVariable=True
+   bExpandedInDesigner=True
+End Object
+Begin Object Class=/Script/UMG.TextBlock Name="TxtBtnUnirse" ExportPath="/Script/UMG.TextBlock'/Game/BackrUms/Network/WBP_MenuConexion.WBP_MenuConexion:WidgetTree.TxtBtnUnirse'"
+   Text=NSLOCTEXT("MenuConexion", "BtnJoin", "UNIRSE POR IP")
+   ColorAndOpacity=(SpecifiedColor=(R=0.020000,G=0.020000,B=0.020000,A=1.000000))
+   Font=(FontObject="/Script/Engine.Font'/Engine/EngineFonts/Roboto.Roboto'",TypefaceFontName="Bold",Size=16)
+   Justification=Center
+End Object
+Begin Object Class=/Script/UMG.Button Name="BtnLocal" ExportPath="/Script/UMG.Button'/Game/BackrUms/Network/WBP_MenuConexion.WBP_MenuConexion:WidgetTree.BtnLocal'"
+   Begin Object Class=/Script/UMG.ButtonSlot Name="ButtonSlot_0" ExportPath="/Script/UMG.ButtonSlot'/Game/BackrUms/Network/WBP_MenuConexion.WBP_MenuConexion:WidgetTree.BtnLocal.ButtonSlot_0'"
+   End Object
+   Begin Object Name="ButtonSlot_0" ExportPath="/Script/UMG.ButtonSlot'/Game/BackrUms/Network/WBP_MenuConexion.WBP_MenuConexion:WidgetTree.BtnLocal.ButtonSlot_0'"
+      Padding=(Left=12.000000,Top=8.000000,Right=12.000000,Bottom=8.000000)
+      Parent="/Script/UMG.Button'BtnLocal'"
+      Content="/Script/UMG.TextBlock'TxtBtnLocal'"
+   End Object
+   Slots(0)="/Script/UMG.ButtonSlot'ButtonSlot_0'"
+   bIsVariable=True
+   bExpandedInDesigner=True
+End Object
+Begin Object Class=/Script/UMG.TextBlock Name="TxtBtnLocal" ExportPath="/Script/UMG.TextBlock'/Game/BackrUms/Network/WBP_MenuConexion.WBP_MenuConexion:WidgetTree.TxtBtnLocal'"
+   Text=NSLOCTEXT("MenuConexion", "BtnLocal", "JUGAR LOCAL (PANTALLA DIVIDIDA)")
+   ColorAndOpacity=(SpecifiedColor=(R=0.020000,G=0.020000,B=0.020000,A=1.000000))
+   Font=(FontObject="/Script/Engine.Font'/Engine/EngineFonts/Roboto.Roboto'",TypefaceFontName="Bold",Size=16)
+   Justification=Center
+End Object
+Begin Object Class=/Script/UMG.Button Name="BtnSalir" ExportPath="/Script/UMG.Button'/Game/BackrUms/Network/WBP_MenuConexion.WBP_MenuConexion:WidgetTree.BtnSalir'"
+   Begin Object Class=/Script/UMG.ButtonSlot Name="ButtonSlot_0" ExportPath="/Script/UMG.ButtonSlot'/Game/BackrUms/Network/WBP_MenuConexion.WBP_MenuConexion:WidgetTree.BtnSalir.ButtonSlot_0'"
+   End Object
+   Begin Object Name="ButtonSlot_0" ExportPath="/Script/UMG.ButtonSlot'/Game/BackrUms/Network/WBP_MenuConexion.WBP_MenuConexion:WidgetTree.BtnSalir.ButtonSlot_0'"
+      Padding=(Left=12.000000,Top=8.000000,Right=12.000000,Bottom=8.000000)
+      Parent="/Script/UMG.Button'BtnSalir'"
+      Content="/Script/UMG.TextBlock'TxtBtnSalir'"
+   End Object
+   Slots(0)="/Script/UMG.ButtonSlot'ButtonSlot_0'"
+   bIsVariable=True
+   bExpandedInDesigner=True
+End Object
+Begin Object Class=/Script/UMG.TextBlock Name="TxtBtnSalir" ExportPath="/Script/UMG.TextBlock'/Game/BackrUms/Network/WBP_MenuConexion.WBP_MenuConexion:WidgetTree.TxtBtnSalir'"
+   Text=NSLOCTEXT("MenuConexion", "BtnQuit", "SALIR")
+   ColorAndOpacity=(SpecifiedColor=(R=0.020000,G=0.020000,B=0.020000,A=1.000000))
+   Font=(FontObject="/Script/Engine.Font'/Engine/EngineFonts/Roboto.Roboto'",TypefaceFontName="Bold",Size=16)
+   Justification=Center
+End Object
