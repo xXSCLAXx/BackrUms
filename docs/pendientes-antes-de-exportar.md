@@ -42,8 +42,8 @@ Ordenado por lo que más se nota al jugar.
 2. **Opciones de vídeo**: resolución, pantalla completa / ventana y calidad gráfica. Ahora no hay ninguna en el juego.
 3. **Pantalla de carga** entre el menú y la partida (ahora la imagen se queda quieta unos segundos).
 4. **Icono y nombre del `.exe`**, y pantalla de inicio con el logo.
-5. **Aviso en el registro**: el gestor de la partida pide la criatura 3 y 4 cuando solo hay 2 (inofensivo, pero
-   hay que limpiarlo; se arregla al tocar las criaturas en la fase 2).
+5. ~~**Aviso en el registro**: el gestor de la partida pide la criatura 3 y 4 cuando solo hay 2~~ — hecho en la
+   fase 2: `VelocidadCriaturas` recorre en bucle todas las criaturas que haya.
 
 ### Mandos
 6. **Cruceta del DualSense**: ahora no hace nada (RawInput la entrega como un "hat"); usarla para moverse por los menús.

@@ -617,6 +617,11 @@ def juego():
         v = eas.spawn_actor_from_class(unreal.NavMeshBoundsVolume, unreal.Vector(*c_), unreal.Rotator(0, 0, 0))
         v.set_actor_scale3d(unreal.Vector(t_[0] / 200.0, t_[1] / 200.0, t_[2] / 200.0))
         v.set_actor_label(nom); v.set_folder_path(car)
+    # director de criaturas (fase 2, lo crea yuri_criaturas.py): vive en este subnivel
+    di = "/Game/BackrUms/Criaturas/BP_DirectorCriaturas"
+    if EAL.does_asset_exist(di):
+        a = eas.spawn_actor_from_class(unreal.load_class(None, di + ".BP_DirectorCriaturas_C"), unreal.Vector(-30000, 3000, 200), unreal.Rotator(0, 0, 0))
+        a.set_actor_label("DirectorCriaturas"); a.set_folder_path(car)
     log("  %d puntos de llave, %d escondites" % (len(PUNTOS_LLAVE), n))
 
 
