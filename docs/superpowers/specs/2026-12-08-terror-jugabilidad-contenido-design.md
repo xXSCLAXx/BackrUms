@@ -100,8 +100,14 @@ Cada fase: script propio en `Tools/`, prueba PIE automática, commit en español
 
 1. **Fase 1 — Jugador y mandos**: mandos, correr, linterna, pilas, escondites, indicadores, dificultad,
    pantalla de controles actualizada.
-2. **Fase 2 — Criaturas y sonido**: Kharisiri, Jukumari, latido/distorsión, todo el audio.
-3. **Fase 3 — Contenido**: notas, acertijo, intro, estadísticas y mejor tiempo.
+2. **Fase 2 — Criaturas y sonido**: Kharisiri, Jukumari, latido/distorsión, todo el audio. Además: el ajuste de
+   velocidad por dificultad recorre todas las criaturas que existan (hoy pide 4 por índice fijo y solo hay 2).
+3. **Fase 3 — Contenido**: notas, acertijo, intro, estadísticas y mejor tiempo. Además: pantalla de carga entre el
+   menú y la partida (título, "CARGANDO…" y un consejo al azar).
+4. **Fase 4 — Preparar la exportación** (añadida el 8 dic): memoria de vídeo (texturas y calidad por defecto),
+   opciones de vídeo (resolución, pantalla completa / ventana, calidad), icono y nombre del `.exe`, y mandos:
+   cruceta del DualSense, botón atrás, iconos de botones según el dispositivo, prueba por cable USB y con Xbox,
+   vibración (solo Xbox), invertir eje Y. Después: exportar y probar en red.
 
 ### 8.2 Controles
 

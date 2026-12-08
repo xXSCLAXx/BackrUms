@@ -24,6 +24,14 @@ Actualizado: 8 de diciembre de 2026 (rama `feature/yuri`).
 | Modelos de Richard y Anakin | Compañeros |
 | Erratas de la landing ("Jhorddy", "Rojas Catunta") | Tarea aparte |
 
+## Reparto en fases (acordado el 8 dic)
+
+- **Fase 2**: criaturas y sonido + punto 5 (aviso de las criaturas).
+- **Fase 3**: contenido + punto 3 (pantalla de carga).
+- **Fase 4 (nueva)**: puntos 1, 2 y 4 (memoria de vídeo, opciones de vídeo, icono y nombre del `.exe`) y los de
+  mandos (6 a 11). Después, exportar y probar en red.
+- Sin fase todavía: 12 a 17.
+
 ## Pulido que falta (nuevo)
 
 Ordenado por lo que más se nota al jugar.
