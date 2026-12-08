@@ -109,6 +109,9 @@ Cada fase: script propio en `Tools/`, prueba PIE automática, commit en español
    cruceta del DualSense, botón atrás, iconos de botones según el dispositivo, prueba por cable USB y con Xbox,
    vibración (solo Xbox), invertir eje Y. Después: exportar y probar en red.
 
+**Fase 1.5 — Mapa** (añadida el 8 dic, va antes de la fase 2): biblioteca y cafetería nuevas, unidas al edificio
+de pruebas por un ascensor. Detalle en 8.16.
+
 ### 8.2 Controles
 
 | Acción | J1 teclado | J2 teclado | Mando Xbox | DualSense |
@@ -266,6 +269,34 @@ Todo pasa por `SM_Ajustes` (respeta el volumen de OPCIONES). Los generados se cr
 - Replicados por jugador: escondido, linterna encendida, energía y batería (para HUD y para que el servidor
   decida si una criatura lo ve/oye).
 - Prueba real en red: etapa siguiente (no objetivo de esta ronda), pero nada debe asumir "solo local".
+
+### 8.16 Biblioteca, cafetería y ascensor (fase 1.5)
+
+Inspiradas en las fotos que pasó Yuri de la biblioteca y la cafetería de Unifranz La Paz (versión "inspirada en",
+no copia exacta). Aprobado el 8 dic.
+
+- **Sin tocar los mapas de Danner**: las salas van en un subnivel propio `LVL_Ala_Yuri`, lejos del resto
+  (x ≈ -30000) para que no se vean desde el edificio. De `LVL_Combined` (Aldo) solo se añade la carga de ese
+  subnivel (siempre cargado).
+- **Biblioteca** (≈ 30 × 20 m, doble altura): vigas en el techo, altillo con escalera metálica y barra frente a
+  los ventanales, mesas largas de madera con sillas blancas, estantes con libros, mostrador "BIBLIOTECA".
+- **Cafetería** (≈ 25 × 15 m): suelo claro brillante, pared verde de plantas, mesas pequeñas con sillas blancas,
+  mostrador, máquinas expendedoras, tele, ventanales.
+- Afuera de los ventanales: ciudad de noche (plano oscuro con luces), sin salida por ahí.
+- Lo que no existe en el proyecto (estantes, mesas largas, sillas de plástico) se arma con piezas simples
+  (`LevelPrototyping`) y materiales de madera y blanco; los libros son el libro de Megascans repetido y teñido.
+- **Ascensor**: un ascensor en cada piso (planta baja = junto al panel que ya existe en el edificio de pruebas,
+  biblioteca, cafetería). Dentro, un panel con un botón por piso.
+  - Cambio frente a lo aprobado: el menú no se maneja con cursor. Python no puede crear eventos "Run on Server",
+    así que un menú local no podría mover al jugador en red. En su lugar, al entrar en la cabina aparece en
+    pantalla el cartel **"¿A QUÉ PISO?"** con los tres pisos, se resalta el botón al que **miras** y se confirma
+    con interactuar (E / I / Cuadrado / X). El servidor decide el piso con la misma dirección de la mirada
+    (igual que los escondites: agacharse un instante avisa al servidor).
+  - Viaje: pantalla a negro ~1 s y el jugador aparece en la cabina del piso elegido. El piso actual sale atenuado.
+- **Juego**: casi todo a oscuras con luces que parpadean; 4 puntos de llave nuevos (`PuntoLlave`), escondites en
+  casilleros y bajo el mostrador, pilas, volumen de navegación (la navegación ya es dinámica).
+- **Brújula**: si el objetivo está en otra zona (edificio ↔ salas nuevas), apunta al ascensor ("ASCENSOR").
+- Fase 2: las criaturas también podrán aparecer en estos pisos, para que el ascensor no sea un escape seguro.
 
 ## 9. Pruebas
 
